@@ -3,19 +3,19 @@
 This is initial Wiki placeholder until the gem works.
 
 ```bash
-$ ruby -Ilib ./bin/tail_draft hello test --from abc 
+$ ruby -Ilib ./bin/windclutter
 ```
 
 ## Gem Handling
 
 ```bash
 $ gem signin
-$ gem build tail_draft.gemspec
-$ gem push tail_draft-x.x.x.gem
+$ gem build windclutter.gemspec
+$ gem push windclutter-x.x.x.gem
 ```
 
 ## Shell executable
 
 ```bash
-$ chmod a+x bin/tail_draft
+$ chmod a+x bin/windclutter
 ```
