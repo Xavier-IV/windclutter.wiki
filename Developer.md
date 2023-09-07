@@ -1,21 +1,36 @@
 ## Setup
 
-This is initial Wiki placeholder until the gem works.
+This is initial Wiki.
 
 ```bash
-$ ruby -Ilib ./bin/windclutter
+$ bundle install
+
+$ rake windclutter
 ```
 
-## Gem Handling
+## Gem publishing
+
+We use rake to manage all common scripts.
 
 ```bash
 $ gem signin
-$ gem build windclutter.gemspec
-$ gem push windclutter-x.x.x.gem
 ```
 
-## Shell executable
 
-```bash
-$ chmod a+x bin/windclutter
+To learn available rake commands, run:
+```
+$ rake -T
+```
+
+```
+rake bump:major[no_args]      # Bump major part of gem version
+rake bump:minor[no_args]      # Bump minor part of gem version
+rake bump:patch[no_args]      # Bump patch part of gem version
+
+rake default                  # Run tests
+
+rake gem:build                # Build the gem
+rake gem:push                 # Push the latest gem that was built
+
+rake test                     # Run tests
 ```
