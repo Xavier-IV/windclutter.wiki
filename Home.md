@@ -23,12 +23,44 @@ $ windclutter use
 ```
 
 
-```bash
+## In Action
+### 1. Single file analysis -f
 
+```
 $ windclutter analysis -f src/index.html
+```
 
+```
 # output
-{"px-4"=>1, "py-2"=>1, "bg-primary-100"=>1}
+
+Analysing src/index.html...
+Done!
+{
+                 "flex" => 3,
+             "flex-col" => 3,
+}
+```
+
+### 2. Project traversal -t (NEW)
+Provide an option with your file extension, and let it do its magic! 🎉
+
+```
+$ windclutter analysis -t .html
+```
+
+```
+# output
+
+Analysing .html...
+Traversed 22 .html file(s)... 🎉
+{
+            "flex" => 44,
+        "flex-col" => 31,
+    "items-center" => 30,
+     "text-center" => 21,
+           "gap-2" => 14
+}
+...and 120 more
 ```
 
 ## Concept
