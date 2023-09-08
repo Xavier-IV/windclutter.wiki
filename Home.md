@@ -18,24 +18,14 @@ To get started, install WindClutter into your system.
 ```bash
 $ gem install windclutter
 
-$ windclutter install
+$ cd your_project
+$ windclutter use
 ```
 
-Head over to your desired project, and init windclutter.
-
-Let's say its a `bigtodo` project.
-
-```
-bigtodo
-
-src/
-├─ index.html
-```
 
 ```bash
-$ windclutter project use bigtodo
 
-$ windclutter analysis file src/index.html
+$ windclutter analysis -f src/index.html
 
 # output
 {"px-4"=>1, "py-2"=>1, "bg-primary-100"=>1}
